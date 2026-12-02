@@ -1,0 +1,44 @@
+diff --git a/.gitignore b/.gitignore
+index af55971..f06235c 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -1,2 +1,2 @@
+-"node_modules" 
+-"dist" 
++node_modules
++dist
+diff --git a/README.md b/README.md
+index 5cc5d9f..9f3e6ce 100644
+--- a/README.md
++++ b/README.md
+@@ -14,6 +14,11 @@ React · Recharts · Vite · Netlify
+ - Compteurs animés au chargement
+ - Responsive mobile
+ 
++## Limites des données
++Les chiffres (population 2015, 2020 et 2025, PIB en milliards de dollars, accès à Internet en %) sont des valeurs indicatives saisies à la main dans `src/data.js`. Ils ne viennent d'aucune source citée et l'année du PIB et de l'accès Internet n'est pas précisée. Ne pas s'en servir pour une étude ou un article.
++
++Piste d'amélioration : les remplacer par les indicateurs de la Banque mondiale (population, PIB) et de l'UIT (accès Internet), avec l'année et la source affichées pour chaque chiffre.
++
+ ## Lancer en local
+ ```bash
+ npm install
+@@ -24,4 +29,4 @@ npm run dev
+ L'Afrique est souvent absente des outils de dataviz accessibles. Africa Pulse rend la donnée africaine visible et exploitable — pour les étudiants, chercheurs, journalistes ou décideurs.
+ 
+ ---
+-Fait par [Gaïus Chanis HONTONWAKOU](https://chanishg.netlify.app)
++Fait par [Gaïus Chanis HONTONWAKOU](https://gaiuschanis.vercel.app)
+diff --git a/src/App.jsx b/src/App.jsx
+index dfd215f..eb6cc32 100644
+--- a/src/App.jsx
++++ b/src/App.jsx
+@@ -255,7 +255,7 @@ export default function App() {
+         </div>
+ 
+         <p style={{ textAlign: "center", fontSize: "11px", color: C.muted, letterSpacing: "0.08em", marginTop: "1.5rem", paddingBottom: "1rem" }}>
+-          AFRICA PULSE · Gaïus Chanis HONTONWAKOU · Données indicatives 2025
++          AFRICA PULSE · Gaïus Chanis HONTONWAKOU · Données indicatives, saisies à la main et non sourcées
+         </p>
+       </main>
+ 

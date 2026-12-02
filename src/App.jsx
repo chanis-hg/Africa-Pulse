@@ -255,7 +255,7 @@ export default function App() {
         </div>
 
         <p style={{ textAlign: "center", fontSize: "11px", color: C.muted, letterSpacing: "0.08em", marginTop: "1.5rem", paddingBottom: "1rem" }}>
-          AFRICA PULSE · Gaïus Chanis HONTONWAKOU · Données indicatives 2025
+          AFRICA PULSE · Gaïus Chanis HONTONWAKOU · Données indicatives, saisies à la main et non sourcées
         </p>
       </main>
 
